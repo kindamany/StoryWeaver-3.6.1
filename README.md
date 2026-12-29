@@ -479,6 +479,9 @@ There are several things I would not want you to misunderstand:
 
 There is also an important security detail: the HTML's Content Security Policy sets `connect-src 'none'`, meaning the app is not configured to make network connections. It is therefore not a Google Drive-connected application.
 
+## Important
+Confirmed working on Android 10+ and should work on Android 8 or 9. It is unlikely to work well without heavy modification on Android 7 and older.
+
 ### 9\. ChatGPT’s overall assessment
 
 “Good writing and story-planning tool
